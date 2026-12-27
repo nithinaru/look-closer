@@ -1,0 +1,5 @@
+fonttools
+brotli
+opencv-python
+numpy
+pillow

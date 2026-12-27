@@ -1,0 +1,200 @@
+{
+ "A": {
+  "place": "Lake Guakhmaz, Azerbaijan",
+  "lat": 40.664,
+  "lon": 47.11,
+  "what": "lake"
+ },
+ "B": {
+  "place": "Holla Bend, Arkansas River, USA",
+  "lat": 35.1448,
+  "lon": -93.0546,
+  "what": "old river bends"
+ },
+ "C": {
+  "place": "Potomac River, Maryland, USA",
+  "lat": 38.448,
+  "lon": -77.224,
+  "what": "river"
+ },
+ "D": {
+  "place": "Nukuoro Atoll, Micronesia",
+  "lat": 3.848,
+  "lon": 154.932,
+  "what": "reef, turned on its side"
+ },
+ "E": {
+  "place": "Bellona Plateau, Coral Sea",
+  "lat": -20.6,
+  "lon": 158.3,
+  "what": "bloom of stirred-up sand"
+ },
+ "E2": {
+  "place": "Wrangell, Alaska, USA",
+  "lat": 56.192,
+  "lon": -132.024,
+  "what": "fjords"
+ },
+ "E3": {
+  "place": "Westfjords, Iceland",
+  "lat": 65.92,
+  "lon": -23.6,
+  "what": "land between fjords"
+ },
+ "F": {
+  "place": "La Primavera, Colombia",
+  "lat": 5.4494,
+  "lon": -69.7992,
+  "what": "forest along a stream"
+ },
+ "G": {
+  "place": "Fonte Boa, Amazon River, Brazil",
+  "lat": -2.4419,
+  "lon": -66.21,
+  "what": "river"
+ },
+ "H": {
+  "place": "Portland Inlet, Alaska and British Columbia",
+  "lat": 55.01,
+  "lon": -130.15,
+  "what": "fjords"
+ },
+ "I": {
+  "place": "Conesus Lake, New York, USA",
+  "lat": 42.7864,
+  "lon": -77.7161,
+  "what": "lake"
+ },
+ "J": {
+  "place": "Great Barrier Reef, Australia",
+  "lat": -18.3487,
+  "lon": 146.8476,
+  "what": "reef"
+ },
+ "K": {
+  "place": "Albemarle Sound, North Carolina, USA",
+  "lat": 35.968,
+  "lon": -76.105,
+  "what": "inlets"
+ },
+ "L": {
+  "place": "Lake Teletskoye, Russia",
+  "lat": 51.656,
+  "lon": 87.6,
+  "what": "lake"
+ },
+ "L2": {
+  "place": "Upper Arrow Lake, Canada",
+  "lat": 50.756,
+  "lon": -117.9,
+  "what": "lake"
+ },
+ "M": {
+  "place": "Tian Shan, Kyrgyzstan",
+  "lat": 42.1212,
+  "lon": 80.0456,
+  "what": "glaciers"
+ },
+ "N": {
+  "place": "Shenandoah River, Virginia, USA",
+  "lat": 38.7725,
+  "lon": -78.4045,
+  "what": "river"
+ },
+ "O": {
+  "place": "Manicouagan, Canada",
+  "lat": 51.378,
+  "lon": -68.674,
+  "what": "frozen crater lake"
+ },
+ "O2": {
+  "place": "Nukuoro Atoll, Micronesia",
+  "lat": 3.848,
+  "lon": 154.932,
+  "what": "reef"
+ },
+ "O3": {
+  "place": "Mount Taranaki, New Zealand",
+  "lat": -39.297,
+  "lon": 174.064,
+  "what": "forest around a volcano"
+ },
+ "P": {
+  "place": "Mackenzie River, Canada",
+  "lat": 68.2151,
+  "lon": -134.3876,
+  "what": "river and an old bend"
+ },
+ "Q": {
+  "place": "Egmont National Park, New Zealand",
+  "lat": -39.27,
+  "lon": 174.03,
+  "what": "the same forest, with its tail"
+ },
+ "R": {
+  "place": "Colorado River, Utah, USA",
+  "lat": 38.44,
+  "lon": -109.749,
+  "what": "canyon river"
+ },
+ "R2": {
+  "place": "Lago Futalaufquen, Argentina",
+  "lat": -42.83,
+  "lon": -71.65,
+  "what": "lake"
+ },
+ "S": {
+  "place": "Mackenzie River, Canada",
+  "lat": 68.417,
+  "lon": -134.143,
+  "what": "river"
+ },
+ "T": {
+  "place": "Liwa, United Arab Emirates",
+  "lat": 23.175,
+  "lon": 53.798,
+  "what": "farms in the desert"
+ },
+ "U": {
+  "place": "Southeast Greenland",
+  "lat": 62.648,
+  "lon": -42.246,
+  "what": "island"
+ },
+ "V": {
+  "place": "Cellina and Meduna, Italy",
+  "lat": 46.1115,
+  "lon": 12.7574,
+  "what": "gravel rivers"
+ },
+ "W": {
+  "place": "Ponoy River, Russia",
+  "lat": 67.0364,
+  "lon": 40.3387,
+  "what": "river"
+ },
+ "X": {
+  "place": "Sermersooq, Greenland",
+  "lat": 66.6181,
+  "lon": -36.3683,
+  "what": "glaciers"
+ },
+ "Y": {
+  "place": "Lake Como, Italy",
+  "lat": 45.991,
+  "lon": 9.312,
+  "what": "lake"
+ },
+ "Z": {
+  "place": "Mohammed Boudiaf, Algeria",
+  "lat": 34.9887,
+  "lon": 4.3891,
+  "what": "folded rock"
+ },
+ "period": {
+  "place": "Crater Lake, Oregon, USA",
+  "lat": 42.936,
+  "lon": -122.101,
+  "what": "crater lake"
+ }
+}
